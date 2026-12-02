@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>신들의 무서운 장난</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="pauseBtn" hidden aria-label="일시정지">II</button>
+
+<!-- 화면 글자는 전부 config/text.js 에서 채워짐 (data-t = 문구 이름) -->
+<div class="ov" id="tap" style="background:rgba(27,21,48,.55)">
+  <p class="tapmsg" id="tapMsg" data-t="tapToStart"></p>
+  <small data-t="tapNote"></small>
+</div>
+
+<div id="introTitle" hidden>
+  <h1 data-t="title"></h1>
+  <p class="tagline" data-t="tagline"></p>
+</div>
+<div id="skipHint" hidden data-t="skipHint"></div>
+
+<div class="ov" id="menu" hidden style="background:rgba(27,21,48,.35)">
+  <h1 data-t="title"></h1>
+  <p class="sub" data-t="subtitle"></p>
+  <button id="startBtn" data-t="start"></button>
+  <small data-t="menuNote"></small>
+</div>
+
+<div class="ov" id="desk" hidden>
+  <h2 class="accent" data-t="deskTitle"></h2>
+  <p class="sub" data-t="deskBody"></p>
+  <button id="deskGo" class="alt" data-t="deskGo"></button>
+</div>
+
+<div class="ov" id="pause" hidden>
+  <h2 data-t="paused"></h2>
+  <div class="row"><button id="resume" data-t="resume"></button><button id="toMenu" class="alt" data-t="toMenu"></button></div>
+</div>
+
+<div class="ov" id="end" hidden>
+  <h2 id="endT" class="accent"></h2>
+  <p class="sub" id="endS"></p>
+  <div class="row"><button id="again" data-t="again"></button><button id="endMenu" class="alt" data-t="toMenu"></button></div>
+</div>
+
+<div class="ov" id="rot"><div class="phone"></div><p class="sub" data-t="rotate"></p></div>
+
+<!-- 설정 (디자인 바꿀 땐 이 파일들만 고치면 됨) -->
+<script src="theme.js"></script>
+<script src="weapons.js"></script>
+<script src="maps.js"></script>
+<script src="gameplay.js"></script>
+<script src="text.js"></script>
+<script src="audio.js"></script>
+<!-- 게임 엔진 -->
+<script src="game.js"></script>
+</body>
+</html>
